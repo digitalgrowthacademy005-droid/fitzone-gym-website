@@ -1,0 +1,2771 @@
+
+/* ==============================================
+   GYMCOACH - FINAL RESPONSIVE CSS
+   TABLET / MOBILE / SMALL MOBILE
+============================================== */
+
+
+/* ==============================================
+   LARGE LAPTOP - 1450px
+============================================== */
+
+@media (max-width: 1450px) {
+
+    .site-header {
+        width: 94%;
+    }
+
+    .main-header {
+        gap: 18px;
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+
+    .logo-text h1 {
+        font-size: 29px;
+    }
+
+    .header-services {
+        gap: 16px;
+    }
+
+    .service-item {
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .service-item i {
+        font-size: 19px;
+    }
+
+    .phone-button {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .get-started {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+}
+
+
+/* ==============================================
+   TABLET - 1100px
+============================================== */
+
+@media (max-width: 1100px) {
+
+    .site-header {
+        width: 95%;
+        border-radius: 65px;
+    }
+
+    .main-header {
+        min-height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 18px 4%;
+    }
+
+    .header-services {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding-top: 10px;
+    }
+
+    .navigation {
+        width: 92%;
+    }
+
+    .nav-link {
+        font-size: 12px;
+        padding: 10px 8px;
+    }
+}
+
+
+/* ==============================================
+   MOBILE - 767px
+============================================== */
+
+@media (max-width: 767px) {
+
+    /* OUTER HEADER */
+
+    .site-header {
+        width: 97%;
+        max-width: none;
+        top: 4px;
+        margin: 6px auto 0;
+        border-radius: 12px !important;
+        overflow: hidden;
+    }
+
+
+    /* ==========================================
+       TOP ROW
+       CHENNAI + TIMING LEFT
+       FOLLOW US RIGHT
+    ========================================== */
+
+    .top-bar {
+        min-height: 42px;
+        padding: 7px 10px;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 5px;
+
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .top-left {
+        width: auto;
+        min-width: 0;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 8px;
+    }
+
+    .top-left span {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+
+        font-size: 8px;
+        white-space: nowrap;
+    }
+
+    .top-left i {
+        color: var(--red);
+        font-size: 9px;
+    }
+
+    .top-divider {
+        display: none !important;
+    }
+
+
+    /* SOCIAL ICONS */
+
+    .top-social {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 4px;
+        flex-shrink: 0;
+    }
+
+    .top-social::before {
+        content: "Follow Us:";
+        font-size: 8px;
+        margin-right: 2px;
+        white-space: nowrap;
+    }
+
+    .top-social a {
+        width: 22px;
+        height: 22px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        font-size: 9px;
+        border-radius: 50%;
+    }
+
+
+    /* ==========================================
+       MAIN HEADER
+       LOGO LEFT / ACTIONS RIGHT
+    ========================================== */
+
+    .main-header {
+        min-height: auto;
+        padding: 12px 10px 9px;
+
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        grid-template-areas:
+            "logo actions"
+            "services services";
+
+        align-items: center;
+        gap: 12px 5px;
+    }
+
+
+    /* LOGO - LEFT */
+
+    .logo {
+        grid-area: logo;
+        width: auto;
+
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 5px;
+    }
+
+    .logo-icon {
+        width: 31px;
+        height: 31px;
+        flex-shrink: 0;
+
+        border-radius: 8px;
+        font-size: 15px;
+    }
+
+    .logo-text h1 {
+        font-size: clamp(16px, 4.5vw, 21px);
+        letter-spacing: -1px;
+        white-space: nowrap;
+    }
+
+    .logo-text p {
+        margin-top: 3px;
+        font-size: 5.5px;
+        letter-spacing: 1.7px;
+        white-space: nowrap;
+    }
+
+
+    /* PHONE + GET STARTED - RIGHT */
+
+    .header-actions {
+        grid-area: actions;
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: flex-end;
+        flex-wrap: nowrap;
+        gap: 6px;
+    }
+
+    .phone-button {
+        min-height: 32px;
+        min-width: max-content;
+        padding: 6px 10px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+
+        font-size: 8px;
+        border-radius: 100px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .phone-button i {
+        font-size: 10px;
+        flex-shrink: 0;
+    }
+
+    .get-started {
+        min-height: 32px;
+        padding: 6px 10px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+
+        font-size: 9px;
+        border-radius: 100px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .get-started i {
+        font-size: 11px;
+    }
+
+
+    /* ==========================================
+       SERVICES - ONE HORIZONTAL ROW
+    ========================================== */
+
+    .header-services {
+        grid-area: services;
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 3px;
+        padding: 5px 2px;
+
+        border: none !important;
+    }
+
+    .service-item {
+        flex: 1 1 0;
+        min-width: 0;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+
+        font-size: clamp(7px, 2vw, 10px);
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    .service-item i {
+        font-size: clamp(11px, 3vw, 15px);
+        flex-shrink: 0;
+    }
+
+
+    /* ==========================================
+       NAVIGATION - ALL LINKS FIT
+    ========================================== */
+
+    .navigation {
+        width: calc(100% - 20px);
+        min-height: 34px;
+
+        margin: 0 auto 9px;
+        padding: 3px 4px;
+
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0;
+
+        background: #ffffff;
+        border-radius: 12px !important;
+
+        overflow: hidden;
+    }
+
+    .nav-link {
+        flex: 1 1 0;
+        min-width: 0;
+        min-height: 27px;
+        padding: 4px 2px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        color: #111111;
+        background: transparent;
+
+        border: none;
+        border-radius: 100px;
+
+        font-size: clamp(6px, 1.65vw, 8px);
+        font-weight: 700;
+        letter-spacing: -0.3px;
+        line-height: 1;
+        text-align: center;
+        white-space: nowrap;
+
+        clip-path: none !important;
+    }
+
+    .nav-link:hover {
+        color: var(--red);
+        background: #f5f5f5;
+    }
+
+    .nav-link.active {
+        color: #ffffff;
+        background: var(--red);
+        border-radius: 100px;
+    }
+
+    .nav-link::before,
+    .nav-link::after {
+        display: none !important;
+        content: none !important;
+    }
+}
+
+
+/* ==============================================
+   SMALL MOBILE - 480px
+============================================== */
+
+@media (max-width: 480px) {
+
+    .site-header {
+        width: 97%;
+        border-radius: 12px !important;
+    }
+
+
+    /* TOP ROW */
+
+    .top-bar {
+        padding: 6px 7px;
+        gap: 3px;
+    }
+
+    .top-left {
+        gap: 6px;
+    }
+
+    .top-left span {
+        font-size: 7px;
+    }
+
+    .top-left i {
+        font-size: 8px;
+    }
+
+    .top-social {
+        gap: 3px;
+    }
+
+    .top-social::before {
+        font-size: 7px;
+    }
+
+    .top-social a {
+        width: 20px;
+        height: 20px;
+        font-size: 8px;
+    }
+
+
+    /* LOGO + ACTIONS */
+
+    .main-header {
+        padding: 10px 7px 8px;
+        gap: 9px 3px;
+    }
+
+    .logo {
+        gap: 4px;
+    }
+
+    .logo-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 13px;
+    }
+
+    .logo-text h1 {
+        font-size: 17px;
+    }
+
+    .logo-text p {
+        font-size: 5px;
+        letter-spacing: 1.3px;
+    }
+
+    .phone-button {
+        min-height: 30px;
+        min-width: max-content;
+        padding: 5px 8px;
+        font-size: 7px;
+        gap: 5px;
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .get-started {
+        min-height: 30px;
+        padding: 5px 8px;
+        font-size: 8px;
+    }
+
+
+    /* SERVICES */
+
+    .header-services {
+        gap: 3px;
+        padding-top: 5px;
+    }
+
+    .service-item {
+        font-size: 7px;
+        gap: 3px;
+    }
+
+    .service-item i {
+        font-size: 11px;
+    }
+
+
+    /* COMPACT NAVIGATION */
+
+    .navigation {
+        width: calc(100% - 16px);
+        min-height: 31px;
+        margin-bottom: 8px;
+        padding: 2px 3px;
+        gap: 0;
+        border-radius: 12px !important;
+    }
+
+    .nav-link {
+        min-height: 25px;
+        padding: 3px 1px;
+        font-size: 6.5px;
+        letter-spacing: -0.4px;
+    }
+}
+
+
+/* ==============================================
+   EXTRA SMALL MOBILE - 360px
+============================================== */
+
+@media (max-width: 360px) {
+
+    /* TOP ROW */
+
+    .top-left {
+        gap: 4px;
+    }
+
+    .top-left span {
+        font-size: 6.5px;
+    }
+
+    .top-social::before {
+        display: none;
+    }
+
+    .top-social {
+        gap: 3px;
+    }
+
+    .top-social a {
+        width: 19px;
+        height: 19px;
+    }
+
+
+    /* LOGO */
+
+    .logo-text h1 {
+        font-size: 15px;
+    }
+
+    .logo-icon {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+    }
+
+
+    /* ACTIONS */
+
+    .phone-button {
+        min-height: 29px;
+        min-width: max-content;
+        padding: 5px 7px;
+        font-size: 6.5px;
+        gap: 4px;
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .get-started {
+        padding: 5px 7px;
+        font-size: 7px;
+    }
+
+
+    /* SERVICES */
+
+    .service-item {
+        font-size: 6.5px;
+        gap: 2px;
+    }
+
+    .service-item i {
+        font-size: 10px;
+    }
+
+
+    /* EXTRA SMALL NAVIGATION */
+
+    .navigation {
+        width: calc(100% - 12px);
+        min-height: 29px;
+        padding: 2px;
+        border-radius: 12px !important;
+    }
+
+    .nav-link {
+        min-height: 23px;
+        padding: 3px 0;
+        font-size: 5.8px;
+        letter-spacing: -0.4px;
+    }
+}
+
+
+/* ==============================================
+   SOCIAL LABEL
+============================================== */
+
+.top-social::before {
+    content: none !important;
+    display: none !important;
+}
+
+/* ==========================================
+   GYMCOACH HEADER - PHONE NUMBER VISIBILITY
+   FINAL MOBILE OVERRIDE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .main-header {
+        grid-template-columns: minmax(0, 1fr) auto !important;
+    }
+
+    .logo {
+        min-width: 0;
+    }
+
+    .logo-text {
+        min-width: 0;
+    }
+
+    .header-actions {
+        width: auto !important;
+        min-width: max-content !important;
+        justify-self: end;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 5px;
+    }
+
+    .phone-button {
+        display: inline-flex !important;
+        width: auto !important;
+        min-width: max-content !important;
+        flex: 0 0 auto !important;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        padding: 7px 10px !important;
+        white-space: nowrap !important;
+        overflow: visible !important;
+    }
+
+    .phone-button i,
+    .phone-button span {
+        display: inline-block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        flex-shrink: 0 !important;
+    }
+
+    .get-started {
+        flex: 0 0 auto !important;
+        white-space: nowrap !important;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .phone-button {
+        padding: 6px 8px !important;
+        font-size: 7px !important;
+        gap: 4px;
+    }
+
+    .phone-button i {
+        font-size: 9px !important;
+    }
+
+    .header-actions {
+        gap: 4px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .phone-button {
+        padding: 5px 6px !important;
+        font-size: 6px !important;
+    }
+
+    .phone-button i {
+        font-size: 8px !important;
+    }
+
+    .get-started {
+        padding: 5px 6px !important;
+        font-size: 7px !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   GYMCOACH HERO - FINAL RESPONSIVE CSS
+   #FFD600 | #B8B8B8 | #101114 | #FFFFFF
+========================================= */
+
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .gym-visual {
+        width: 96%;
+        height: 580px;
+    }
+
+    .visual-content {
+        width: 76%;
+    }
+
+    .visual-content h1 {
+        font-size: clamp(62px, 8vw, 92px);
+    }
+
+    .visual-explore {
+        width: 115px;
+        height: 115px;
+    }
+
+    .explore-arrow {
+        width: 55px;
+        height: 55px;
+        font-size: 31px;
+    }
+
+    .visual-video {
+        height: 145px;
+    }
+
+    .visual-cta {
+        min-height: 55px;
+        padding: 0 22px;
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 767px) {
+
+    .gym-visual {
+        position: relative;
+        width: 96%;
+        height: 420px;
+        min-height: 0;
+        margin: 10px auto;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    .visual-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 58% center;
+    }
+
+    .visual-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(16,17,20,0.20) 0%,
+            rgba(16,17,20,0.42) 45%,
+            rgba(16,17,20,0.95) 100%
+        );
+    }
+
+    .visual-content {
+        position: absolute;
+        top: 12px;
+        left: 5%;
+        width: 90%;
+        max-width: none;
+    }
+
+    .visual-eyebrow {
+        display: block !important;
+        margin: 0 0 7px;
+        color: #FFFFFF;
+        font-size: 9px;
+        letter-spacing: 3px;
+        line-height: 1.3;
+    }
+
+    .visual-eyebrow span {
+        color: #FFD600;
+    }
+
+    .visual-content h1 {
+        margin: 0;
+        font-size: clamp(48px, 9vw, 68px);
+        line-height: 0.86;
+        letter-spacing: -3px;
+    }
+
+    .visual-subtitle {
+        margin: 5px 0 0;
+        font-size: 9px;
+        letter-spacing: 3px;
+        line-height: 1.3;
+    }
+
+    .visual-description {
+        max-width: 350px;
+        margin: 7px 0 0;
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .visual-explore {
+        position: absolute;
+        top: 36%;
+        right: 5%;
+        bottom: auto;
+        width: 65px;
+        height: 65px;
+    }
+
+    .explore-arrow {
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+
+    .visual-video {
+        position: absolute;
+        left: 4%;
+        bottom: 6%;
+        width: 23%;
+        max-width: 115px;
+        height: 68px;
+        border-radius: 9px;
+        overflow: hidden;
+    }
+
+    .visual-video img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .video-play {
+        width: 30px;
+        height: 30px;
+        font-size: 11px;
+    }
+
+    .visual-cta {
+        position: absolute;
+        right: 4%;
+        bottom: 7%;
+        min-height: 36px;
+        padding: 0 11px;
+        gap: 5px;
+        font-size: 9px;
+    }
+
+    .visual-cta span {
+        font-size: 15px;
+    }
+
+    .visual-counter {
+        bottom: 1%;
+        font-size: 8px;
+        gap: 5px;
+    }
+
+    .counter-line {
+        width: 20px;
+        height: 2px;
+    }
+}
+
+
+/* =========================================
+   MOBILE - 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* RECTANGULAR HERO */
+
+    .gym-visual {
+        position: relative;
+        width: 96%;
+        height: 256px;
+        min-height: 0;
+        max-height: none;
+        aspect-ratio: auto;
+
+        margin: 0 auto 8px;
+        padding: 0;
+
+        border: 2px solid #FFFFFF;
+        border-radius: 12px;
+        overflow: hidden;
+    }
+
+    /* BACKGROUND */
+
+    .visual-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 58% center;
+    }
+
+    .visual-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(16,17,20,0.22) 0%,
+            rgba(16,17,20,0.42) 45%,
+            rgba(16,17,20,0.96) 100%
+        );
+    }
+
+    /* COMPLETE TEXT BLOCK - 20PX LOWER */
+
+    .visual-content {
+        position: absolute !important;
+
+        top: 26px !important;
+        left: 5% !important;
+        right: auto !important;
+        bottom: auto !important;
+
+        width: 90% !important;
+        height: auto !important;
+        max-width: none !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        justify-content: flex-start !important;
+
+        transform: none !important;
+    }
+
+    /* TRAIN - TRANSFORM - THRIVE */
+
+    .visual-eyebrow {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+
+        margin: 0 0 5px !important;
+        padding: 0 !important;
+
+        color: #FFFFFF !important;
+        font-size: 7px !important;
+        font-weight: 700 !important;
+        letter-spacing: 1.8px !important;
+        line-height: 1.3 !important;
+        white-space: nowrap;
+    }
+
+    .visual-eyebrow span {
+        color: #FFD600 !important;
+        padding: 0 3px;
+    }
+
+    /* MAIN HEADING */
+
+    .visual-content h1 {
+        display: block !important;
+        width: 100%;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        color: #FFFFFF;
+        font-size: clamp(32px, 9vw, 42px);
+        line-height: 0.80 !important;
+        letter-spacing: -2px;
+        font-style: italic;
+    }
+
+    .visual-content h1 span {
+        color: #FFD600 !important;
+    }
+
+    /* SUBTITLE */
+
+    .visual-subtitle {
+        margin: 4px 0 0 !important;
+        padding: 0 !important;
+
+        color: #FFFFFF;
+        font-size: 7px;
+        line-height: 1.2 !important;
+        letter-spacing: 1.8px;
+    }
+
+    /* DESCRIPTION */
+
+    .visual-description {
+        max-width: 270px;
+
+        margin: 4px 0 0 !important;
+        padding: 0 !important;
+
+        color: #B8B8B8;
+        font-size: 9px;
+        line-height: 1.3 !important;
+    }
+
+    /* EXPLORE PROGRAMS */
+
+    .visual-explore {
+        position: absolute !important;
+
+        top: 31% !important;
+        right: 5% !important;
+        bottom: auto !important;
+
+        width: 46px !important;
+        height: 46px !important;
+    }
+
+    .explore-arrow {
+        width: 22px !important;
+        height: 22px !important;
+        font-size: 14px !important;
+    }
+
+    /* VIDEO THUMBNAIL */
+
+    .visual-video {
+        position: absolute !important;
+
+        left: 4% !important;
+        bottom: 7% !important;
+
+        width: 23%;
+        max-width: 88px;
+        height: 54px !important;
+
+        padding: 0;
+        overflow: hidden;
+
+        border: 1px solid #FFFFFF;
+        border-radius: 8px;
+    }
+
+    .visual-video img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* VIDEO PLAY BUTTON */
+
+    .video-play {
+        width: 24px;
+        height: 24px;
+        font-size: 9px;
+        padding-left: 2px;
+    }
+
+    /* START YOUR FREE TRIAL */
+
+    .visual-cta {
+        position: absolute !important;
+
+        right: 4% !important;
+        bottom: 9% !important;
+
+        min-height: 29px;
+        padding: 0 8px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+
+        border-radius: 30px;
+        font-size: 7px;
+        white-space: nowrap;
+    }
+
+    .visual-cta span {
+        font-size: 12px;
+    }
+
+    /* SLIDE COUNTER */
+
+    .visual-counter {
+        position: absolute;
+        left: 50%;
+        bottom: 1%;
+
+        gap: 4px;
+        font-size: 6px;
+    }
+
+    .counter-line {
+        width: 14px;
+        height: 2px;
+    }
+
+    /* VIDEO POPUP */
+
+    .visual-video-modal {
+        padding: 18px;
+    }
+
+    .visual-video-container {
+        width: 100%;
+        max-height: 65vh;
+        aspect-ratio: 16 / 9;
+    }
+
+    .visual-video-close {
+        width: 39px;
+        height: 39px;
+        top: -17px;
+        right: -10px;
+        font-size: 24px;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE - 360px
+========================================= */
+
+@media (max-width: 360px) {
+
+    .gym-visual {
+        height: 243px !important;
+    }
+
+    .visual-content {
+        top: 26px !important;
+        left: 5% !important;
+    }
+
+    .visual-eyebrow {
+        display: block !important;
+        font-size: 6px !important;
+        letter-spacing: 1.4px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .visual-content h1 {
+        font-size: 30px;
+        line-height: 0.80 !important;
+    }
+
+    .visual-subtitle {
+        margin-top: 3px !important;
+        font-size: 6px;
+    }
+
+    .visual-description {
+        margin-top: 3px !important;
+        font-size: 8px;
+    }
+
+    .visual-explore {
+        top: 31% !important;
+        width: 43px !important;
+        height: 43px !important;
+    }
+
+    .explore-arrow {
+        width: 20px !important;
+        height: 20px !important;
+        font-size: 13px !important;
+    }
+
+    .visual-video {
+        width: 22%;
+        max-width: 78px;
+        height: 48px !important;
+        bottom: 7% !important;
+    }
+
+    .video-play {
+        width: 22px;
+        height: 22px;
+        font-size: 8px;
+    }
+
+    .visual-cta {
+        min-height: 26px;
+        padding: 0 6px;
+        font-size: 6px;
+        bottom: 9% !important;
+    }
+
+    .visual-cta span {
+        font-size: 11px;
+    }
+
+    .visual-counter {
+        font-size: 5px;
+        gap: 3px;
+    }
+
+    .counter-line {
+        width: 12px;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .visual-slide,
+    .visual-slide img,
+    .visual-explore,
+    .explore-arrow,
+    .visual-video-modal,
+    .visual-video-container {
+        transition: none;
+    }
+
+    .explore-ring {
+        animation: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .coach-about {
+        padding: 45px 3% 30px;
+    }
+
+    .coach-heading h2 {
+        font-size: 38px;
+    }
+
+    .coach-stage {
+        height: 430px;
+    }
+
+    .coach-person {
+        width: 320px;
+        height: 370px;
+    }
+
+    .coach-card {
+        width: 220px;
+        min-height: 70px;
+        padding: 9px;
+        gap: 8px;
+    }
+
+    .card-left-top,
+    .card-right-top {
+        top: 55px;
+    }
+
+    .card-left-bottom,
+    .card-right-bottom {
+        top: 280px;
+    }
+
+    .card-content h3 {
+        font-size: 10px;
+    }
+
+    .card-content p {
+        font-size: 8px;
+    }
+}
+
+
+/* =========================================
+   TABLET / MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .coach-about {
+        padding: 25px 4% 20px;
+        min-height: auto;
+    }
+
+    /* SECTION HEADING */
+
+    .coach-heading {
+        margin-bottom: 8px;
+    }
+
+    .coach-kicker {
+        font-size: 7px;
+        letter-spacing: 2px;
+        gap: 7px;
+    }
+
+    .kicker-dot {
+        width: 6px;
+        height: 6px;
+    }
+
+    /* Keep complete heading in one line */
+
+    .coach-heading h2 {
+        display: block;
+        width: 100%;
+        white-space: nowrap;
+        font-size: clamp(15px, 3.7vw, 25px);
+        letter-spacing: -0.8px;
+        line-height: 1.1;
+        margin: 8px 0 5px;
+        text-align: center;
+    }
+
+    .coach-heading h2 span {
+        display: inline;
+        white-space: nowrap;
+    }
+
+    .coach-heading p {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+
+    /* MAIN STAGE */
+
+    .coach-stage {
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 7px;
+        margin-top: 8px;
+    }
+
+    .coach-svg {
+        display: none;
+    }
+
+
+    /* CENTRAL CHARACTER */
+
+    .coach-person {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        width: min(55vw, 230px);
+        height: 155px;
+        grid-column: 1 / -1;
+        grid-row: 1;
+        margin: 0 auto 5px;
+        transform: none;
+    }
+
+    .coach-character {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center bottom;
+    }
+
+    .coach-label {
+        min-width: 115px;
+        padding: 5px 8px;
+        bottom: 0;
+    }
+
+    .coach-label strong {
+        font-size: 9px;
+    }
+
+    .coach-label span {
+        font-size: 6px;
+    }
+
+
+    /* EXPERTISE CARDS */
+
+    .coach-card {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        min-height: 55px;
+        padding: 6px;
+        gap: 6px;
+        border-radius: 7px;
+    }
+
+    .card-number {
+        flex: 0 0 21px;
+        width: 21px;
+        height: 21px;
+        font-size: 7px;
+    }
+
+    .card-content h3 {
+        font-size: 8px;
+        line-height: 1.3;
+        margin-bottom: 3px;
+    }
+
+    .card-content p {
+        font-size: 6px;
+        line-height: 1.3;
+    }
+
+
+    /* CTA */
+
+    .coach-bottom {
+        margin-top: 12px;
+    }
+
+    .coach-journey {
+        min-height: 36px;
+        padding: 0 18px;
+        font-size: 9px;
+        gap: 9px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .coach-about {
+        padding: 20px 4% 16px;
+    }
+
+    .coach-heading {
+        margin-bottom: 5px;
+    }
+
+    .coach-kicker {
+        font-size: 6px;
+        letter-spacing: 1.5px;
+    }
+
+    /* ONE-LINE HEADING */
+
+    .coach-heading h2 {
+        width: 100%;
+        white-space: nowrap;
+        font-size: clamp(14px, 4.1vw, 19px);
+        letter-spacing: -0.6px;
+        line-height: 1.1;
+        margin: 7px 0 4px;
+    }
+
+    .coach-heading h2 span {
+        display: inline;
+        white-space: nowrap;
+    }
+
+    .coach-heading p {
+        font-size: 9px;
+        line-height: 1.35;
+        max-width: 310px;
+        margin: auto;
+    }
+
+
+    /* COMPACT STAGE */
+
+    .coach-stage {
+        gap: 6px;
+        margin-top: 6px;
+    }
+
+
+    /* CHARACTER */
+
+    .coach-person {
+        width: min(48vw, 175px);
+        height: 125px;
+        margin-bottom: 3px;
+    }
+
+    .coach-label {
+        min-width: 100px;
+        padding: 4px 6px;
+    }
+
+    .coach-label strong {
+        font-size: 8px;
+    }
+
+    .coach-label span {
+        font-size: 5px;
+    }
+
+
+    /* CARDS */
+
+    .coach-card {
+        min-height: 48px;
+        padding: 5px;
+        gap: 5px;
+        border-radius: 6px;
+    }
+
+    .card-number {
+        flex-basis: 18px;
+        width: 18px;
+        height: 18px;
+        font-size: 6px;
+    }
+
+    .card-content h3 {
+        font-size: 7px;
+        line-height: 1.2;
+        margin-bottom: 3px;
+    }
+
+    .card-content p {
+        font-size: 6px;
+        line-height: 1.3;
+    }
+
+
+    /* BUTTON */
+
+    .coach-bottom {
+        margin-top: 10px;
+    }
+
+    .coach-journey {
+        min-height: 33px;
+        padding: 0 15px;
+        font-size: 8px;
+        gap: 8px;
+    }
+
+    .coach-journey span {
+        font-size: 16px;
+    }
+}
+
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .coach-about {
+        padding: 17px 3% 14px;
+    }
+
+    /* Smaller one-line heading */
+
+    .coach-heading h2 {
+        font-size: 13px;
+        letter-spacing: -0.5px;
+    }
+
+    .coach-heading p {
+        font-size: 8px;
+    }
+
+    .coach-person {
+        width: 145px;
+        height: 110px;
+    }
+
+    .coach-card {
+        min-height: 44px;
+        padding: 4px;
+        gap: 4px;
+    }
+
+    .card-number {
+        flex-basis: 17px;
+        width: 17px;
+        height: 17px;
+    }
+
+    .card-content h3 {
+        font-size: 6.5px;
+    }
+
+    .card-content p {
+        font-size: 5.5px;
+    }
+
+    .coach-journey {
+        min-height: 31px;
+        font-size: 7px;
+    }
+}
+
+
+/* =========================================
+   MOBILE CHARACTER ANIMATION
+========================================= */
+
+@keyframes mobilePersonEnter {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes mobilePersonFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .coach-about *,
+    .coach-about *::before,
+    .coach-about *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .coach-heading h2,
+    .coach-person,
+    .coach-card {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .training-section {
+        padding: 65px 3%;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .training-grid {
+        gap: 14px;
+    }
+
+    .training-card,
+    .training-card-content {
+        min-height: 330px;
+    }
+
+    .training-card-content {
+        width: 82%;
+        padding: 19px 16px;
+    }
+
+    .training-card h3 {
+        font-size: 21px;
+    }
+
+    .training-card p {
+        font-size: 12px;
+    }
+
+    .training-checklist li {
+        font-size: 10px;
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .training-section {
+        padding: 55px 4%;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .training-heading {
+        margin-bottom: 28px;
+    }
+
+    .training-heading h2 {
+        font-size: 36px;
+    }
+
+    .training-heading p {
+        font-size: 14px;
+    }
+
+    .training-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .training-card,
+    .training-card-content {
+        min-height: 310px;
+    }
+
+    .training-card-content {
+        width: 85%;
+        padding: 18px 15px;
+    }
+
+    .training-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .training-card h3 {
+        font-size: 20px;
+    }
+
+    .training-card p {
+        font-size: 12px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .training-section {
+        padding: 42px 5% 38px;
+
+        background-position: center center;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+
+    .training-heading {
+        margin-bottom: 24px;
+    }
+
+    .training-eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .training-eyebrow span {
+        width: 26px;
+        height: 2px;
+    }
+
+    .training-heading h2 {
+        font-size: clamp(24px, 7vw, 34px);
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .training-heading p {
+        max-width: 350px;
+        margin-top: 11px;
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .training-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .training-card,
+    .training-card-content {
+        min-height: 250px;
+    }
+
+    .training-card {
+        border-radius: 17px;
+    }
+
+    .training-card-content {
+        width: 76%;
+        padding: 17px 15px;
+    }
+
+    .training-card::before {
+        background: linear-gradient(
+            90deg,
+            rgba(16,17,20,.94) 0%,
+            rgba(16,17,20,.82) 34%,
+            rgba(16,17,20,.48) 57%,
+            rgba(16,17,20,.10) 100%
+        );
+    }
+
+    .training-card::after {
+        width: 25px;
+        height: 145px;
+        right: 23%;
+    }
+
+    .training-icon {
+        width: 44px;
+        height: 44px;
+        margin-bottom: 9px;
+    }
+
+    .training-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .training-card h3 {
+        font-size: 19px;
+        margin-bottom: 8px;
+    }
+
+    .training-card p {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .training-checklist {
+        margin-top: 8px;
+        padding-top: 7px;
+    }
+
+    .training-checklist li {
+        font-size: 9px;
+        margin-bottom: 4px;
+    }
+
+    .online-card .training-photo {
+        object-position: 68% center;
+    }
+
+    .inperson-card .training-photo {
+        object-position: 72% center;
+    }
+
+    .nutrition-card .training-photo {
+        object-position: 78% center;
+    }
+
+    .pilates-card .training-photo {
+        object-position: 75% center;
+    }
+
+    .weight-card .training-photo {
+        object-position: 75% center;
+    }
+
+    .muscle-card .training-photo {
+        object-position: 78% center;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .training-section {
+        padding: 35px 4% 30px;
+    }
+
+    .training-heading h2 {
+        font-size: 24px;
+    }
+
+    .training-heading p {
+        font-size: 11px;
+    }
+
+    .training-card,
+    .training-card-content {
+        min-height: 230px;
+    }
+
+    .training-card-content {
+        width: 82%;
+        padding: 14px 12px;
+    }
+
+    .training-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .training-icon svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .training-card h3 {
+        font-size: 17px;
+    }
+
+    .training-card p {
+        font-size: 10px;
+    }
+
+    .training-checklist li {
+        font-size: 8px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   SUCCESS STORIES - RESPONSIVE CSS
+===================================== */
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .success-section {
+        padding: 75px 3%;
+    }
+
+    .success-heading h2 {
+        font-size: 48px;
+    }
+
+    .success-card {
+        flex: 0 0 calc((100% - 22px) / 2);
+    }
+
+    .success-images {
+        height: 340px;
+    }
+
+    .success-info h3 {
+        font-size: 21px;
+    }
+
+    .weight-result {
+        font-size: 22px;
+    }
+
+    .success-stats {
+        gap: 10px;
+    }
+
+    .success-stats span {
+        font-size: 12px;
+    }
+
+    .success-arrow {
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
+    }
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .success-section {
+        padding: 60px 4%;
+    }
+
+    .success-heading {
+        margin-bottom: 30px;
+    }
+
+    .success-eyebrow {
+        gap: 9px;
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .success-eyebrow span {
+        width: 30px;
+        height: 3px;
+    }
+
+    .success-heading h2 {
+        font-size: 37px;
+        line-height: 1.15;
+    }
+
+    .success-heading p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .success-carousel {
+        gap: 8px;
+    }
+
+    .success-card {
+        flex: 0 0 100%;
+        min-width: 0;
+        border-width: 2px;
+        border-radius: 20px;
+    }
+
+    .success-images {
+        height: 310px;
+    }
+
+    .success-info {
+        min-height: 145px;
+        padding: 13px 9px 15px;
+        border-radius: 15px 15px 0 0;
+    }
+
+    .success-info h3 {
+        font-size: 21px;
+    }
+
+    .weight-result {
+        font-size: 21px;
+        padding: 5px 20px;
+    }
+
+    .success-stats {
+        gap: 9px;
+    }
+
+    .success-stats span {
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .success-stats span + span {
+        padding-left: 9px;
+    }
+
+    .success-stats i {
+        font-size: 14px;
+    }
+
+    .success-arrow {
+        flex: 0 0 32px;
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+        border-width: 1px;
+    }
+
+    .success-dots {
+        margin-top: 23px;
+    }
+
+    .success-dot {
+        width: 10px;
+        height: 10px;
+    }
+
+    .success-explore {
+        gap: 10px;
+        margin-top: 27px;
+    }
+
+    .success-explore > span {
+        width: 20px;
+        height: 3px;
+    }
+
+    .success-explore a {
+        gap: 9px;
+        padding: 13px 19px;
+        font-size: 12px;
+    }
+
+    .success-explore a i {
+        font-size: 15px;
+    }
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .success-heading h2 {
+        font-size: 31px;
+    }
+
+    .success-images {
+        height: 260px;
+    }
+
+    .success-stats {
+        gap: 7px;
+    }
+
+    .success-stats span {
+        font-size: 10px;
+    }
+
+    .success-arrow {
+        flex: 0 0 28px;
+        width: 28px;
+        height: 28px;
+        font-size: 11px;
+    }
+
+    .success-explore a {
+        padding: 12px 13px;
+        font-size: 10px;
+    }
+}
+
+
+/* =====================================
+   TOUCH AND DRAG SUPPORT
+===================================== */
+
+.success-viewport {
+    overflow: hidden;
+    cursor: grab;
+    touch-action: pan-y;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.success-viewport:active {
+    cursor: grabbing;
+}
+
+.success-track {
+    display: flex;
+    will-change: transform;
+}
+
+.success-card img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .success-track,
+    .success-images img,
+    .success-arrow,
+    .success-dot,
+    .success-explore a {
+        transition: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+
+    .social-float {
+        right: 14px;
+        bottom: 20px;
+        gap: 12px;
+    }
+
+    .social-float-btn {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .social-float-btn,
+    .social-float-btn::before {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ======================================
+   LAPTOP / SMALL DESKTOP
+====================================== */
+
+@media (max-width: 1200px) {
+
+    .gym-contact {
+        padding: 55px 3% 30px;
+    }
+
+    .contact-main {
+        grid-template-columns: .75fr 1fr 1.2fr;
+        gap: 18px;
+    }
+
+ .trainer-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: none;
+}
+    .contact-logo {
+        margin-bottom: 30px;
+    }
+
+    .contact-logo h2 {
+        font-size: 29px;
+    }
+
+    .contact-heading h1 {
+        font-size: clamp(43px, 5vw, 62px);
+    }
+
+    .contact-heading p {
+        font-size: 14px;
+    }
+
+    .contact-form-wrap {
+        padding: 58px 22px 25px;
+    }
+
+    .form-title h2 {
+        font-size: 21px;
+    }
+
+    .contact-bottom-bar {
+        margin-left: 15%;
+        gap: 18px;
+        padding: 18px 22px;
+    }
+}
+
+/* ======================================
+   TABLET
+====================================== */
+
+@media (max-width: 950px) {
+
+    .gym-contact {
+        padding: 55px 4% 35px;
+    }
+
+    .contact-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 22px;
+    }
+
+    .contact-trainer {
+    grid-column: 1;
+    grid-row: 1;
+    min-height: 420px;
+    height: 420px;
+    overflow: visible;
+}
+
+.trainer-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: none;
+}
+
+    .contact-info {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .contact-form-wrap {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        max-width: 680px;
+        margin: 15px auto 0;
+    }
+
+    .contact-bottom-bar {
+        margin: 28px 0 0;
+    }
+
+    .contact-heading h1 {
+        font-size: clamp(45px, 6vw, 65px);
+    }
+
+    .contact-benefits {
+        max-width: 100%;
+    }
+}
+
+/* ======================================
+   MOBILE
+====================================== */
+
+@media (max-width: 600px) {
+
+    .gym-contact {
+        padding: 40px 17px 28px;
+    }
+
+    .contact-bg {
+        background-position: center;
+    }
+
+    .contact-overlay {
+        background: rgba(3, 5, 8, .84);
+    }
+
+    .contact-main {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .contact-trainer {
+        width: 100%;
+        min-height: 0;
+        height: 310px;
+        order: 1;
+    }
+
+    .trainer-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 310px;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: none;
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 65%,
+        rgba(0, 0, 0, 0.9) 75%,
+        rgba(0, 0, 0, 0.6) 85%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        #000 0%,
+        #000 65%,
+        rgba(0, 0, 0, 0.9) 75%,
+        rgba(0, 0, 0, 0.6) 85%,
+        transparent 100%
+    );
+}
+
+    .trainer-glow {
+        width: 75%;
+        height: 65%;
+        left: 12%;
+    }
+
+    .contact-info {
+        width: 100%;
+        order: 2;
+        padding: 5px 5px 15px;
+        text-align: center;
+    }
+
+    .contact-logo {
+        justify-content: center;
+        margin-bottom: 28px;
+    }
+
+    .contact-logo h2 {
+        font-size: 30px;
+    }
+
+    .contact-heading {
+        text-align: center;
+    }
+
+    .contact-eyebrow {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .contact-heading h1 {
+        margin: 12px 0 15px;
+        font-size: clamp(43px, 12vw, 58px);
+    }
+
+    .contact-heading p {
+        max-width: 390px;
+        margin: 18px auto 25px;
+        font-size: 13px;
+    }
+
+    .contact-benefits {
+        max-width: 430px;
+        margin: auto;
+        gap: 7px;
+    }
+
+    .benefit-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 21px;
+        border-radius: 11px;
+    }
+
+    .benefit-item {
+        font-size: 10px;
+    }
+
+    /* FORM */
+
+    .contact-form-wrap {
+        order: 3;
+        width: 100%;
+        margin: 25px 0 0;
+        padding: 58px 18px 22px;
+        border-radius: 22px;
+    }
+
+    .form-title {
+        top: -23px;
+        min-height: 52px;
+        padding: 10px 18px;
+        gap: 8px;
+    }
+
+    .form-title h2 {
+        font-size: 19px;
+    }
+
+    .form-title-icon {
+        font-size: 23px;
+    }
+
+    .gym-enquiry-form {
+        gap: 13px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .form-field input {
+        min-height: 49px;
+    }
+
+    .form-field textarea {
+        min-height: 110px;
+    }
+
+    .contact-submit {
+        min-height: 55px;
+        font-size: 21px;
+    }
+
+    .submit-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 23px;
+    }
+
+    /* CONTACT DETAILS */
+
+    .contact-bottom-bar {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin-top: 25px;
+        padding: 12px 18px;
+        border-radius: 20px;
+    }
+
+    .contact-detail {
+        padding: 15px 0;
+    }
+
+    .detail-icon {
+        width: 46px;
+        height: 46px;
+        flex-basis: 46px;
+        font-size: 21px;
+    }
+
+    .detail-text strong {
+        font-size: 14px;
+    }
+
+    .contact-divider {
+        width: 100%;
+        height: 1px;
+    }
+}
+
+/* ======================================
+   SMALL MOBILE
+====================================== */
+
+@media (max-width: 380px) {
+
+    .gym-contact {
+        padding: 35px 12px 25px;
+    }
+
+    .contact-trainer {
+    height: 270px;
+    min-height: 270px;
+}
+
+.trainer-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 270px;
+    object-fit: contain;
+    object-position: center bottom;
+    transform: none;
+}
+
+    .contact-logo h2 {
+        font-size: 26px;
+    }
+
+    .contact-heading h1 {
+        font-size: 40px;
+    }
+
+    .contact-heading p {
+        font-size: 12px;
+    }
+
+    .benefit-item {
+        font-size: 9px;
+    }
+
+    .benefit-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+
+    .contact-form-wrap {
+        padding: 55px 13px 20px;
+    }
+
+    .form-title h2 {
+        font-size: 16px;
+    }
+
+    .detail-text strong {
+        font-size: 12px;
+    }
+}
