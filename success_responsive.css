@@ -1,0 +1,407 @@
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .ss-hero {
+        min-height: 650px;
+    }
+
+    .ss-hero-container {
+        width: 93%;
+        gap: 30px;
+        grid-template-columns: 0.85fr 1.15fr;
+    }
+
+    .ss-content h1 {
+        font-size: 58px;
+    }
+
+    .ss-card {
+        width: 145px;
+        flex-basis: 145px;
+        height: 250px;
+    }
+
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+
+    .ss-hero {
+        height: auto;
+        min-height: 850px;
+        max-height: none;
+        align-items: flex-start;
+    }
+
+    .ss-hero-container {
+        width: 88%;
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 95px 0 90px;
+    }
+
+    .ss-content {
+        max-width: 650px;
+    }
+
+    .ss-content h1 {
+        font-size: 65px;
+    }
+
+    .ss-content p {
+        max-width: 520px;
+    }
+
+    .ss-gallery {
+        max-width: 100%;
+    }
+
+    .ss-card {
+        width: 175px;
+        flex-basis: 175px;
+        height: 240px;
+    }
+
+    .ss-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.92) 0%,
+            rgba(0, 0, 0, 0.65) 100%
+        );
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .ss-hero {
+        min-height: 800px;
+        height: auto;
+    }
+
+    .ss-hero-container {
+        width: 90%;
+        padding: 95px 0 90px;
+        gap: 40px;
+    }
+
+    .ss-background {
+        position: absolute;
+    }
+
+    .ss-main-image {
+        object-position: 60% center;
+    }
+
+    .ss-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.91) 0%,
+            rgba(0, 0, 0, 0.76) 55%,
+            rgba(0, 0, 0, 0.91) 100%
+        );
+    }
+
+    .ss-category {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+    }
+
+    .ss-category::before {
+        width: 27px;
+    }
+
+    .ss-content h1 {
+        font-size: clamp(40px, 10vw, 58px);
+        letter-spacing: -1.5px;
+        line-height: 1.06;
+    }
+
+    .ss-content p {
+        font-size: 13px;
+        line-height: 1.75;
+        margin: 20px 0 25px;
+    }
+
+    .ss-explore-btn {
+        min-height: 48px;
+        font-size: 10px;
+        padding: 0 17px;
+    }
+
+    .ss-gallery-heading {
+        font-size: 9px;
+        letter-spacing: 1.3px;
+    }
+
+    .ss-card {
+        width: 145px;
+        flex-basis: 145px;
+        height: 220px;
+    }
+
+    .ss-card-info {
+        left: 11px;
+        bottom: 13px;
+    }
+
+    .ss-card-info strong {
+        font-size: 15px;
+    }
+
+    .ss-card-info small {
+        font-size: 7px;
+    }
+
+    .ss-navigation {
+        margin-top: 15px;
+    }
+
+    .ss-arrow {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+    }
+
+    .ss-bottom-scroll {
+        left: 5%;
+        bottom: 18px;
+        font-size: 8px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .ss-hero {
+        min-height: 770px;
+    }
+
+    .ss-hero-container {
+        padding-top: 85px;
+        gap: 35px;
+    }
+
+    .ss-content h1 {
+        font-size: 42px;
+    }
+
+    .ss-content p {
+        font-size: 12px;
+    }
+
+    .ss-card {
+        width: 135px;
+        flex-basis: 135px;
+        height: 205px;
+    }
+
+    .ss-card-info strong {
+        font-size: 14px;
+    }
+
+    .ss-navigation-label {
+        font-size: 8px;
+    }
+
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ss-main-image,
+    .ss-card,
+    .ss-card img,
+    .ss-content {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .ss-scroll-icon {
+        animation: none;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+
+    .transformations-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .transformation-info h3 {
+        font-size: 19px;
+    }
+
+    .weight-result {
+        font-size: 21px;
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .transformations-section {
+        padding: 80px 0;
+    }
+
+    .transformations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .transformation-info {
+        min-height: 180px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .transformations-section {
+        padding: 65px 0;
+    }
+
+    .transformations-container {
+        width: 93%;
+    }
+
+    .transformations-heading {
+        margin-bottom: 35px;
+    }
+
+    .transformations-heading > span {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .transformations-heading h2 {
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    .transformations-heading p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .transformations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px 10px;
+    }
+
+    .transformation-card {
+        border-radius: 16px;
+        border-width: 1.5px;
+    }
+
+    .transformation-card img {
+        aspect-ratio: .88 / 1;
+    }
+
+    .transformation-info {
+        min-height: 137px;
+        padding: 11px 5px;
+    }
+
+    .transformation-info h3 {
+        font-size: 14px;
+        margin-bottom: 9px;
+    }
+
+    .weight-result {
+        min-width: 0;
+        width: 90%;
+        padding: 7px 3px;
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .transformation-meta {
+        min-height: 35px;
+        font-size: 9px;
+        gap: 5px;
+    }
+
+    .transformations-navigation {
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+
+    .transformations-navigation button {
+        min-height: 42px;
+        padding: 0 12px;
+        font-size: 10px;
+    }
+
+    .transformations-navigation span {
+        font-size: 10px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .transformations-heading h2 {
+        font-size: 27px;
+    }
+
+    .transformation-info h3 {
+        font-size: 12px;
+    }
+
+    .weight-result {
+        font-size: 13px;
+    }
+
+    .transformation-meta {
+        font-size: 8px;
+        gap: 4px;
+    }
+}
