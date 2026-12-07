@@ -1,0 +1,340 @@
+
+/* ==========================================
+   GYMCOACH ABOUT HERO
+   RESPONSIVE CSS
+========================================== */
+
+
+/* ==========================================
+   LARGE LAPTOPS
+========================================== */
+
+@media (max-width: 1400px) {
+
+    .about-hero {
+        padding: 60px 3%;
+    }
+
+    .about-hero__panel {
+        min-height: 620px;
+    }
+
+    .about-hero__inner {
+        min-height: 620px;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(280px, 350px)
+            minmax(0, 1fr);
+
+        gap: 25px;
+        padding: 45px 35px;
+    }
+
+    .about-hero__visual {
+        height: 660px;
+        max-width: 350px;
+    }
+
+    .about-hero__copy h1 {
+        font-size: clamp(40px, 4vw, 54px);
+    }
+
+    .about-hero__description {
+        font-size: 15px;
+    }
+
+    .about-hero__experience {
+        gap: 15px;
+        padding: 22px 16px;
+    }
+
+    .about-hero__experience-icon {
+        width: 70px;
+        height: 70px;
+        min-width: 70px;
+        font-size: 28px;
+    }
+
+    .about-hero__experience-text {
+        padding-left: 15px;
+    }
+
+    .about-hero__experience-text h2 {
+        font-size: 22px;
+    }
+
+    .about-hero__experience-text p {
+        font-size: 12px;
+    }
+
+    .about-hero__benefits h2 {
+        font-size: 21px;
+    }
+
+    .about-hero__benefits li {
+        font-size: 13px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLETS / SMALL LAPTOPS
+========================================== */
+
+@media (max-width: 1050px) {
+
+    .about-hero {
+        padding: 55px 4%;
+    }
+
+    .about-hero__panel {
+        min-height: auto;
+        border-radius: 40px;
+    }
+
+    .about-hero__inner {
+        min-height: auto;
+
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+        grid-template-areas:
+            "copy info"
+            "visual visual";
+
+        gap: 45px 30px;
+        padding: 50px 6%;
+    }
+
+    .about-hero__copy {
+        padding: 0;
+    }
+
+    .about-hero__copy h1 {
+        font-size: clamp(38px, 5vw, 55px);
+    }
+
+    .about-hero__description {
+        font-size: 15px;
+    }
+
+    .about-hero__visual {
+        width: 100%;
+        height: 580px;
+        max-width: 450px;
+
+        margin: 0 auto;
+    }
+
+    .about-hero__info {
+        padding: 0;
+    }
+
+    .about-hero__experience {
+        margin-bottom: 30px;
+    }
+
+    .about-hero__benefits h2 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE DEVICES
+========================================== */
+
+@media (max-width: 700px) {
+
+    .about-hero {
+        padding: 35px 15px;
+    }
+
+    .about-hero__panel {
+        min-height: auto;
+        border-radius: 28px;
+    }
+
+    .about-hero__inner {
+        min-height: auto;
+
+        grid-template-columns: minmax(0, 1fr);
+
+        grid-template-areas:
+            "copy"
+            "visual"
+            "info";
+
+        gap: 35px;
+        padding: 35px 22px;
+    }
+
+    /* LEFT CONTENT */
+
+    .about-hero__copy {
+        width: 100%;
+        text-align: left;
+    }
+
+    .about-hero__eyebrow {
+        font-size: 11px;
+        padding: 10px 20px;
+        margin-bottom: 22px;
+    }
+
+    .about-hero__copy h1 {
+        font-size: clamp(36px, 9vw, 48px);
+        letter-spacing: -1.5px;
+        line-height: 1.08;
+    }
+
+    .about-hero__description {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .about-hero__line {
+        margin: 23px 0;
+        width: 110px;
+    }
+
+    .about-hero__cta {
+        font-size: 13px;
+        padding: 13px 19px;
+    }
+
+    /* TRAINER IMAGE WITH WHITE BORDER */
+
+    .about-hero__visual {
+        width: 100%;
+        max-width: 420px;
+        height: 480px;
+
+        margin: 0 auto;
+
+        padding: 6px;
+        border: 2px solid #FFFFFF;
+        border-radius: 27px;
+    }
+
+    .about-hero__image {
+        border-radius: 20px;
+    }
+
+    .about-hero__image-button {
+        width: 75px;
+        height: 75px;
+
+        left: -10px;
+        bottom: 20px;
+
+        font-size: 29px;
+        border-width: 5px;
+    }
+
+    /* RIGHT CONTENT */
+
+    .about-hero__info {
+        width: 100%;
+    }
+
+    .about-hero__experience {
+        padding: 22px 18px;
+        border-radius: 23px;
+        gap: 17px;
+        margin-bottom: 30px;
+    }
+
+    .about-hero__experience-icon {
+        width: 65px;
+        height: 65px;
+        min-width: 65px;
+        font-size: 25px;
+    }
+
+    .about-hero__experience-text h2 {
+        font-size: 22px;
+    }
+
+    .about-hero__experience-text p {
+        font-size: 12px;
+    }
+
+    .about-hero__benefits h2 {
+        font-size: 21px;
+        margin-bottom: 20px;
+    }
+
+    .about-hero__benefits ul {
+        gap: 15px;
+    }
+
+    .about-hero__benefits li {
+        font-size: 13px;
+        gap: 11px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 400px) {
+
+    .about-hero {
+        padding: 30px 12px;
+    }
+
+    .about-hero__inner {
+        padding: 30px 18px;
+        gap: 32px;
+    }
+
+    .about-hero__copy h1 {
+        font-size: 35px;
+    }
+
+    .about-hero__visual {
+        height: 400px;
+        padding: 5px;
+        border-width: 2px;
+        border-radius: 23px;
+    }
+
+    .about-hero__image {
+        border-radius: 17px;
+    }
+
+    .about-hero__experience {
+        gap: 12px;
+        padding: 18px 13px;
+    }
+
+    .about-hero__experience-icon {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 22px;
+    }
+
+    .about-hero__experience-text {
+        padding-left: 12px;
+    }
+
+    .about-hero__experience-text h2 {
+        font-size: 19px;
+    }
+
+    .about-hero__benefits h2 {
+        font-size: 19px;
+    }
+
+    .about-hero__benefits li {
+        font-size: 12px;
+    }
+
+}

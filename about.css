@@ -1,0 +1,938 @@
+
+/* ==========================================
+   GYMCOACH ABOUT HERO SECTION
+   MAIN CSS
+========================================== */
+
+.about-hero {
+    --about-yellow: #FFD600;
+    --about-navy: #101114;
+    --about-white: #FFFFFF;
+    --about-grey: #C5CED7;
+
+    width: 100%;
+    padding: 55px 2%;
+    background: #FFFFFF;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.about-hero *,
+.about-hero *::before,
+.about-hero *::after {
+    box-sizing: border-box;
+}
+
+/* MAIN PANEL */
+
+.about-hero__panel {
+    width: 100%;
+    max-width: 1750px;
+    min-height: 700px;
+    margin: 0 auto;
+
+    position: relative;
+    background: var(--about-navy);
+    border-radius: 55px;
+
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.12);
+}
+
+/* MAIN GRID */
+
+.about-hero__inner {
+    width: 100%;
+    min-height: 700px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(360px, 470px)
+        minmax(0, 1fr);
+
+    grid-template-areas: "copy visual info";
+
+    align-items: center;
+    gap: 45px;
+
+    padding: 60px 55px;
+    position: relative;
+}
+
+/* ==========================================
+   LEFT CONTENT
+========================================== */
+
+.about-hero__copy {
+    grid-area: copy;
+
+    width: 100%;
+    min-width: 0;
+
+    position: relative;
+    z-index: 3;
+}
+
+.about-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 28px;
+
+    background: rgba(255, 255, 255, 0.18);
+    color: var(--about-white);
+
+    border-radius: 50px;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    margin-bottom: 28px;
+}
+
+.about-hero__copy h1 {
+    color: var(--about-white);
+
+    font-size: clamp(48px, 3.8vw, 70px);
+    font-weight: 900;
+    line-height: 1.04;
+    letter-spacing: -2px;
+
+    margin: 0 0 25px;
+}
+
+.about-hero__copy h1 span {
+    display: block;
+    color: var(--about-yellow);
+}
+
+.about-hero__description {
+    max-width: 480px;
+
+    color: var(--about-grey);
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+/* YELLOW LINE */
+
+.about-hero__line {
+    width: 140px;
+    height: 7px;
+
+    background: var(--about-yellow);
+    border-radius: 20px;
+
+    margin: 30px 0;
+}
+
+/* CTA BUTTON */
+
+.about-hero__cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    text-decoration: none;
+
+    background: var(--about-yellow);
+    color: #101114;
+
+    padding: 16px 25px;
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.about-hero__cta span {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.about-hero__cta:hover {
+    background: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.about-hero__cta:hover span {
+    transform: translate(3px, -3px);
+}
+
+/* ==========================================
+   CENTRE TRAINER IMAGE CARD
+   WHITE BORDER
+========================================== */
+
+.about-hero__visual {
+    grid-area: visual;
+
+    width: 100%;
+    height: 750px;
+    max-width: 470px;
+
+    position: relative;
+    z-index: 2;
+
+    justify-self: center;
+
+    padding: 8px;
+
+    background: #FFFFFF;
+    border: 3px solid #FFFFFF;
+    border-radius: 32px;
+
+    overflow: hidden;
+}
+
+.about-hero__image {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center top;
+
+    border-radius: 23px;
+}
+
+/* IMAGE ARROW BUTTON */
+
+.about-hero__image-button {
+    position: absolute;
+
+    left: -40px;
+    bottom: 30px;
+
+    width: 105px;
+    height: 105px;
+
+    background: var(--about-yellow);
+    border: 7px solid #FFFFFF;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #101114;
+    text-decoration: none;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.about-hero__image-button:hover {
+    transform: rotate(45deg);
+    background: #FFFFFF;
+}
+
+/* ==========================================
+   RIGHT CONTENT
+========================================== */
+
+.about-hero__info {
+    grid-area: info;
+
+    width: 100%;
+    min-width: 0;
+
+    position: relative;
+    z-index: 3;
+}
+
+/* EXPERIENCE CARD */
+
+.about-hero__experience {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+
+    background: var(--about-yellow);
+    color: #101114;
+
+    padding: 30px 25px;
+    border-radius: 30px;
+
+    margin-bottom: 45px;
+}
+
+.about-hero__experience-icon {
+    width: 95px;
+    height: 95px;
+    min-width: 95px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF;
+    border-radius: 50%;
+
+    font-size: 38px;
+    color: var(--about-navy);
+}
+
+.about-hero__experience-text {
+    border-left: 2px solid rgba(0, 0, 0, 0.7);
+    padding-left: 22px;
+}
+
+.about-hero__experience-text h2 {
+    color: #101114;
+
+    font-size: 29px;
+    font-weight: 900;
+    line-height: 1.15;
+
+    margin: 0 0 12px;
+}
+
+.about-hero__experience-text p {
+    color: #101114;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    margin: 0;
+}
+
+/* BENEFITS */
+
+.about-hero__benefits h2 {
+    color: var(--about-white);
+
+    font-size: 27px;
+    font-weight: 800;
+
+    margin: 0 0 25px;
+}
+
+.about-hero__benefits ul {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.about-hero__benefits li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: var(--about-white);
+
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.about-hero__check {
+    width: 29px;
+    height: 29px;
+    min-width: 29px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--about-yellow);
+    color: #101114;
+
+    font-size: 18px;
+    font-weight: 900;
+}
+
+/* ACCESSIBILITY */
+
+.about-hero__cta:focus-visible,
+.about-hero__image-button:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 5px;
+}
+
+/* ==========================================
+   REVEAL ANIMATION
+========================================== */
+
+.about-hero__copy,
+.about-hero__visual,
+.about-hero__info {
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.about-hero__visual {
+    transition-delay: 0.15s;
+}
+
+.about-hero__info {
+    transition-delay: 0.25s;
+}
+
+.about-hero.about-visible .about-hero__copy,
+.about-hero.about-visible .about-hero__visual,
+.about-hero.about-visible .about-hero__info {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-hero__copy,
+    .about-hero__visual,
+    .about-hero__info {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   GYMCOACH CERTIFICATE / FITNESS GALLERY
+========================================== */
+
+.fitness-gallery {
+    --gallery-yellow: #FFD600;
+    --gallery-navy: #071B2D;
+    --gallery-gap: 12px;
+    --gallery-row: 6px;
+
+    width: 100%;
+    padding: 85px 5%;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.fitness-gallery *,
+.fitness-gallery *::before,
+.fitness-gallery *::after {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.fitness-gallery__heading {
+    max-width: 1000px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.fitness-gallery__heading span {
+    display: inline-block;
+
+    padding: 9px 24px;
+
+    background: var(--gallery-yellow);
+    color: #101114;
+
+    border-radius: 50px;
+
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.fitness-gallery__heading h2 {
+    color: var(--gallery-navy);
+
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 900;
+    line-height: 1.2;
+
+    margin: 18px 0 12px;
+}
+
+.fitness-gallery__heading h2 strong {
+    color: #E6B900;
+}
+
+.fitness-gallery__heading p {
+    max-width: 750px;
+    margin: 0 auto;
+
+    color: #777777;
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   AUTOMATIC IMAGE COLLAGE
+========================================== */
+
+.fitness-collage {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    grid-auto-rows: var(--gallery-row);
+    grid-auto-flow: row dense;
+
+    gap: var(--gallery-gap);
+    align-items: start;
+}
+
+/* ==========================================
+   IMAGE CARD
+========================================== */
+
+.fitness-collage__item {
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #EEEEEE;
+    border-radius: 22px;
+
+    line-height: 0;
+
+    transition: box-shadow 0.35s ease;
+}
+
+/* IMAGE */
+
+.fitness-collage__item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+
+    object-fit: contain;
+
+    border-radius: inherit;
+
+    transition: transform 0.5s ease;
+}
+
+/* HOVER EFFECT */
+
+.fitness-collage__item:hover {
+    z-index: 2;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.13);
+}
+
+.fitness-collage__item:hover img {
+    transform: scale(1.035);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .fitness-collage__item,
+    .fitness-collage__item img {
+        transition: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   GYMCOACH TRANSFORMATION GALLERY
+========================================== */
+
+.transformation-gallery {
+    --tg-yellow: #FFD600;
+    --tg-navy: #071B2D;
+    --tg-radius: 24px;
+
+    width: 100%;
+    padding: 90px 5%;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.transformation-gallery *,
+.transformation-gallery *::before,
+.transformation-gallery *::after {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   TOP CONTENT
+========================================== */
+
+.transformation-heading {
+    max-width: 950px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.transformation-label {
+    display: inline-block;
+
+    padding: 10px 25px;
+
+    background: var(--tg-yellow);
+    color: #101114;
+
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.8px;
+}
+
+.transformation-heading h2 {
+    color: var(--tg-navy);
+
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 900;
+    line-height: 1.15;
+
+    margin: 22px 0 15px;
+}
+
+.transformation-heading h2 strong {
+    color: #E6B900;
+}
+
+.transformation-heading p {
+    max-width: 700px;
+    margin: 0 auto;
+
+    color: #777777;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   AUTOMATIC COLLAGE GRID
+========================================== */
+
+.transformation-grid {
+    --tg-gap: 12px;
+    --tg-row: 8px;
+
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    grid-auto-rows: var(--tg-row);
+    grid-auto-flow: dense;
+
+    gap: var(--tg-gap);
+    align-items: start;
+}
+
+/* ==========================================
+   IMAGE CARDS
+========================================== */
+
+.transformation-item {
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #EEEEEE;
+    border-radius: var(--tg-radius);
+
+    line-height: 0;
+}
+
+.transformation-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+
+    object-fit: contain;
+
+    border-radius: inherit;
+
+    transition: transform 0.5s ease;
+}
+
+/* IMAGE HOVER */
+
+.transformation-item {
+    transition: box-shadow 0.35s ease;
+}
+
+.transformation-item:hover {
+    box-shadow: 0 15px 35px rgba(7, 27, 45, 0.15);
+    z-index: 2;
+}
+
+.transformation-item:hover img {
+    transform: scale(1.04);
+}
+
+/* ==========================================
+   IMAGE LOAD PLACEHOLDER
+========================================== */
+
+.transformation-item img:not([src]),
+.transformation-item img[src=""] {
+    display: none;
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .transformation-item,
+    .transformation-item img {
+        transition: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   GYMCOACH TRANSFORMATION GALLERY
+========================================== */
+
+.coach-gallery {
+    --cg-yellow: #FFD600;
+    --cg-navy: #071B2D;
+    --cg-gap: 12px;
+    --cg-row: 6px;
+
+    width: 100%;
+    padding: 75px 5% 90px;
+    background: #FFFFFF;
+
+    box-sizing: border-box;
+}
+
+.coach-gallery *,
+.coach-gallery *::before,
+.coach-gallery *::after {
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.coach-gallery-heading {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.coach-gallery-heading span {
+    display: inline-block;
+
+    padding: 9px 23px;
+
+    background: var(--cg-yellow);
+    color: #101114;
+
+    border-radius: 50px;
+
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.coach-gallery-heading h2 {
+    margin: 17px 0 12px;
+
+    color: var(--cg-navy);
+
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 900;
+    line-height: 1.15;
+}
+
+.coach-gallery-heading h2 strong {
+    color: #E6B900;
+}
+
+.coach-gallery-heading p {
+    max-width: 700px;
+    margin: 0 auto;
+
+    color: #858585;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   THREE-COLUMN MASONRY COLLAGE
+========================================== */
+
+.coach-gallery-grid {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    grid-auto-rows: var(--cg-row);
+    grid-auto-flow: row;
+
+    gap: var(--cg-gap);
+    align-items: start;
+}
+
+
+/* ==========================================
+   IMAGE CARDS
+========================================== */
+
+.coach-gallery-item {
+    width: 100%;
+    min-width: 0;
+
+    margin: 0;
+    padding: 0;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #EEEEEE;
+    border-radius: 17px;
+
+    line-height: 0;
+
+    transition: box-shadow 0.35s ease;
+}
+
+
+/* IMAGE DIMENSIONS AUTOMATIC */
+
+.coach-gallery-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+
+    object-fit: contain;
+    border-radius: inherit;
+
+    transition: transform 0.5s ease;
+}
+
+
+/* HOVER EFFECT */
+
+.coach-gallery-item:hover {
+    z-index: 2;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.coach-gallery-item:hover img {
+    transform: scale(1.035);
+}
+
+
+/* IMAGE FOCUS */
+
+.coach-gallery-item img:focus-visible {
+    outline: 3px solid var(--cg-yellow);
+    outline-offset: 3px;
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .coach-gallery-item,
+    .coach-gallery-item img {
+        transition: none;
+    }
+
+}
