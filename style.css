@@ -1796,7 +1796,7 @@ html {
             rgba(16,17,20,.78),
             rgba(16,17,20,.94)
         ),
-        url("Confident Portrait in Black T-Shirtd.png") center/cover no-repeat;
+        url("Muscular Athlete in Adidas-Style Pants.png") center/cover no-repeat;
     animation: backgroundMove 20s ease-in-out infinite alternate;
 }
 
@@ -2284,7 +2284,7 @@ html {
             rgba(16, 17, 20, 0.48),
             rgba(16, 17, 20, 0.72)
         ),
-        url("D8A831AC-8BF5-4933-ACCD-0907D65C76B3.JPG.jpeg");
+        url("Muscular Athlete in Adidas-Style Pants.png");
 
     background-size: cover;
     background-position: center center;
@@ -3642,7 +3642,7 @@ html {
     inset: 0;
     z-index: -3;
     background:
-        url("Cinematic Dark Gym Interior.png")
+        url("Muscular Athlete in Adidas-Style Pants.png")
         center center / cover no-repeat;
     transform: scale(1.04);
     animation: gymBackgroundMove 22s ease-in-out infinite alternate;
@@ -3706,11 +3706,11 @@ html {
 }
 
 .trainer-photo {
-    content: url("Confident Portrait in Black T-Shirtd.png");
+    content: url("Muscular Athlete in Adidas-Style Pants.png");
     display: block;
     position: relative;
     z-index: 2;
-    padding-top: 50px;
+    padding-top: 70px;
 
     width: 100%;
     height: 100%;
@@ -3722,13 +3722,13 @@ html {
     transform: scale(1.15);
     transform-origin: center bottom;
 
-    /* Gradually merge the bottom into the background */
+    /* Gradual bottom fade */
     -webkit-mask-image: linear-gradient(
         to bottom,
         #000 0%,
         #000 65%,
-        rgba(0, 0, 0, 0.9) 75%,
-        rgba(0, 0, 0, 0.55) 88%,
+        rgba(0, 0, 0, 0.85) 75%,
+        rgba(0, 0, 0, 0.45) 88%,
         transparent 100%
     );
 
@@ -3736,12 +3736,10 @@ html {
         to bottom,
         #000 0%,
         #000 65%,
-        rgba(0, 0, 0, 0.9) 75%,
-        rgba(0, 0, 0, 0.55) 88%,
+        rgba(0, 0, 0, 0.85) 75%,
+        rgba(0, 0, 0, 0.45) 88%,
         transparent 100%
     );
-
-    filter: drop-shadow(0 8px 25px rgba(0, 0, 0, 0.4));
 }
 /* CENTRE CONTENT */
 .contact-trainer {
@@ -3759,13 +3757,7 @@ html {
     bottom: 0;
     height: 150px;
     pointer-events: none;
-    background: linear-gradient(
-        to bottom,
-        transparent 0%,
-        rgba(8, 10, 13, 0.35) 35%,
-        rgba(8, 10, 13, 0.85) 75%,
-        #080A0D 100%
-    );
+   
 }
 
 
