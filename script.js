@@ -634,6 +634,179 @@ document.addEventListener("keydown", (event) => {
 
 
 
+/* ==========================================
+   GYMCOACH HORIZONTAL IMAGE SLIDER
+========================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const slider = document.querySelector(".coach-slider");
+
+    if (!slider) return;
+
+    const track = slider.querySelector(".coach-slider-track");
+    const slides = slider.querySelectorAll(".coach-slide");
+
+    const prevButton = slider.querySelector(".coach-prev");
+    const nextButton = slider.querySelector(".coach-next");
+
+    const currentCounter = slider.querySelector(".coach-current");
+    const totalCounter = slider.querySelector(".coach-total");
+
+    let currentIndex = 0;
+    let autoSlide;
+
+    const totalSlides = slides.length;
+
+    if (!totalSlides) return;
+
+    totalCounter.textContent =
+        String(totalSlides).padStart(2, "0");
+
+
+    // UPDATE SLIDER POSITION
+
+    function updateSlider() {
+
+        track.style.transform =
+            `translateX(-${currentIndex * 100}%)`;
+
+        currentCounter.textContent =
+            String(currentIndex + 1).padStart(2, "0");
+
+    }
+
+
+    // NEXT IMAGE
+
+    function nextSlide() {
+
+        currentIndex = (currentIndex + 1) % totalSlides;
+
+        updateSlider();
+
+    }
+
+
+    // PREVIOUS IMAGE
+
+    function prevSlide() {
+
+        currentIndex =
+            (currentIndex - 1 + totalSlides) % totalSlides;
+
+        updateSlider();
+
+    }
+
+
+    // AUTOMATIC SLIDING
+
+    function startAutoSlide() {
+
+        stopAutoSlide();
+
+        autoSlide = setInterval(function () {
+
+            nextSlide();
+
+        }, 3000);
+
+    }
+
+
+    function stopAutoSlide() {
+
+        clearInterval(autoSlide);
+
+    }
+
+
+    // NEXT BUTTON
+
+    nextButton.addEventListener("click", function () {
+
+        nextSlide();
+        startAutoSlide();
+
+    });
+
+
+    // PREVIOUS BUTTON
+
+    prevButton.addEventListener("click", function () {
+
+        prevSlide();
+        startAutoSlide();
+
+    });
+
+
+    // PAUSE ON HOVER
+
+    slider.addEventListener("mouseenter", stopAutoSlide);
+
+    slider.addEventListener("mouseleave", startAutoSlide);
+
+
+    // TOUCH SWIPE SUPPORT
+
+    let touchStartX = 0;
+
+    slider.addEventListener("touchstart", function (event) {
+
+        touchStartX = event.changedTouches[0].screenX;
+
+    }, { passive: true });
+
+
+    slider.addEventListener("touchend", function (event) {
+
+        const touchEndX = event.changedTouches[0].screenX;
+
+        const difference = touchStartX - touchEndX;
+
+        if (Math.abs(difference) > 50) {
+
+            if (difference > 0) {
+                nextSlide();
+            } else {
+                prevSlide();
+            }
+
+            startAutoSlide();
+
+        }
+
+    }, { passive: true });
+
+
+    // START
+
+    updateSlider();
+    startAutoSlide();
+
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
