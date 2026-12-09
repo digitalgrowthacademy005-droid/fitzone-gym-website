@@ -1313,6 +1313,165 @@
 
 
 
+
+
+
+
+/* ==========================================
+   LAPTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .coach-intro {
+        padding: 75px 4%;
+        gap: 32px;
+    }
+
+    .coach-slider {
+        height: 580px;
+    }
+
+    .coach-intro-content h2 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .coach-intro {
+        grid-template-columns: 1fr;
+        gap: 40px;
+
+        padding: 65px 5%;
+    }
+
+    .coach-slider {
+        height: 600px;
+    }
+
+    .coach-intro-content {
+        max-width: 100%;
+    }
+
+    .coach-intro-content h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .coach-intro {
+        padding: 45px 18px;
+        gap: 30px;
+    }
+
+    .coach-slider {
+        height: 460px;
+        border-radius: 13px;
+    }
+
+    .coach-slider-arrow {
+        width: 39px;
+        height: 39px;
+    }
+
+    .coach-prev {
+        left: 12px;
+    }
+
+    .coach-next {
+        right: 12px;
+    }
+
+    .coach-slider-counter {
+        bottom: 16px;
+        left: 16px;
+    }
+
+    .coach-intro-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+    }
+
+    .coach-intro-content h2 {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .coach-intro-content p {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .coach-gallery-btn {
+        width: 100%;
+        padding: 15px 20px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .coach-slider {
+        height: 390px;
+    }
+
+    .coach-intro-content h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* =========================================
    TABLET RESPONSIVE
 ========================================= */
