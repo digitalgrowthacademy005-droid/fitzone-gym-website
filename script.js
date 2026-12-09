@@ -1443,3 +1443,75 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   GYMCOACH - WHATSAPP ENQUIRY FORM
+========================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const enquiryForm = document.getElementById("gymEnquiryForm");
+    const formStatus = document.getElementById("formStatus");
+
+    if (!enquiryForm) return;
+
+    enquiryForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        // Get form values
+        const name = document.getElementById("gymName").value.trim();
+        const phone = document.getElementById("gymPhone").value.trim();
+        const email = document.getElementById("gymEmail").value.trim();
+        const message = document.getElementById("gymMessage").value.trim();
+
+        // WhatsApp receiving number
+        const whatsappNumber = "919360662094";
+
+        // Build WhatsApp enquiry
+        const whatsappMessage =
+`🏋️ NEW GYMCOACH WEBSITE ENQUIRY
+
+👤 Name: ${name}
+
+📱 Mobile Number: ${phone}
+
+📧 Email: ${email}
+
+🎯 Fitness Goals / Enquiry:
+${message}
+
+━━━━━━━━━━━━━━━━
+Source: GYMCOACH Website`;
+
+        // Create WhatsApp URL
+        const whatsappURL =
+            `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+        // Show status
+        if (formStatus) {
+            formStatus.textContent = "Opening WhatsApp...";
+        }
+
+        // Open WhatsApp
+        const whatsappWindow = window.open(whatsappURL, "_blank");
+
+        if (!whatsappWindow) {
+            window.location.href = whatsappURL;
+        }
+
+    });
+
+});
