@@ -1,0 +1,101 @@
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .client-transformations {
+        padding: 75px 4%;
+    }
+
+    .transform-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .transform-heading h2 {
+        font-size: 46px;
+    }
+
+    .transform-heading p {
+        font-size: 17px;
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .client-transformations {
+        padding: 60px 16px;
+    }
+
+    .transform-heading {
+        margin-bottom: 30px;
+    }
+
+    .transform-eyebrow {
+        gap: 9px;
+        margin-bottom: 14px;
+    }
+
+    .transform-eyebrow::before,
+    .transform-eyebrow::after {
+        width: 35px;
+        height: 3px;
+    }
+
+    .transform-eyebrow span {
+        font-size: 12px;
+    }
+
+    .transform-heading h2 {
+        font-size: 32px;
+        letter-spacing: -0.6px;
+        line-height: 1.2;
+    }
+
+    .transform-heading p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .transform-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .gallery-card {
+        border-radius: 11px;
+    }
+
+    .gallery-card img {
+        aspect-ratio: 1.52 / 1;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .client-transformations {
+        padding: 50px 12px;
+    }
+
+    .transform-heading h2 {
+        font-size: 27px;
+    }
+
+    .transform-gallery {
+        gap: 10px;
+    }
+
+    .gallery-card {
+        border-radius: 8px;
+    }
+}
