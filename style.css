@@ -1445,7 +1445,7 @@ section[id] {
     transform: scale(1);
 }
 .coach-slide:first-child img {
-    transform: scale(1.25) translateX(-45px);
+    transform: scale(1.5) translateX(-45px);
     transform-origin: center center;
 }
 /* Second coach image - adjust image position downward */
@@ -1468,6 +1468,7 @@ section[id] {
 .coach-slide:nth-child(3) img {
     transform: scale(1);
     object-position: center 30%;
+      transform: scale(1.05);
 }
 .coach-slide:nth-child(4) img {
     transform: scale(1);
@@ -3969,7 +3970,7 @@ html {
     z-index: -3;
     padding-top: 30px;
     background:
-        url("Muscular Athlete in Adidas-Style Pants.png")
+        url("01c.jpeg")
         center center / cover no-repeat;
     transform: scale(1.04);
     animation: gymBackgroundMove 22s ease-in-out infinite alternate;
