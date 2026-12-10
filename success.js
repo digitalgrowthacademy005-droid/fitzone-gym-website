@@ -267,108 +267,46 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+/* ==========================================
+   GYMCOACH - TRANSFORMATION REVEAL
+========================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    const grid = document.getElementById("transformationsGrid");
-    const nextButton = document.getElementById("transformNext");
-    const prevButton = document.getElementById("transformPrev");
-    const pageLabel = document.getElementById("transformPage");
+    const cards = document.querySelectorAll(".transformation-card");
 
-    if (!grid || !nextButton || !prevButton || !pageLabel) return;
+    if (!cards.length) return;
 
-    const cards = Array.from(
-        grid.querySelectorAll(".transformation-card")
-    );
+    if ("IntersectionObserver" in window) {
 
-    const pageSize = 8;
-    const overlap = 4;
-    let page = 0;
+        const observer = new IntersectionObserver((entries, observer) => {
 
-    const totalPages = Math.ceil(
-        (cards.length - pageSize) / overlap
-    ) + 1;
+            entries.forEach(entry => {
 
-  function getStartIndex() {
-    return Math.min(
-        page * overlap,
-        Math.max(0, cards.length - pageSize)
-    );
-}
+                if (entry.isIntersecting) {
 
-    function updateGallery() {
+                    entry.target.classList.add("is-visible");
 
-        const start = getStartIndex();
-        const end = start + pageSize;
+                    observer.unobserve(entry.target);
 
-        cards.forEach(function (card, index) {
+                }
 
-            const shouldShow =
-                index >= start && index < end;
+            });
 
-            card.classList.remove("is-visible");
-
-            if (shouldShow) {
-                card.hidden = false;
-            } else {
-                card.hidden = true;
-            }
-
+        }, {
+            threshold: 0.12
         });
 
-        // Reflow before applying entrance animation
-        void grid.offsetWidth;
-
-        cards.forEach(function (card, index) {
-
-            if (index >= start && index < end) {
-                card.classList.add("is-visible");
-            }
-
+        cards.forEach(card => {
+            observer.observe(card);
         });
 
-        prevButton.disabled = page === 0;
-        nextButton.disabled = page === totalPages - 1;
+    } else {
 
-        pageLabel.textContent =
-            String(page + 1).padStart(2, "0") +
-            " / " +
-            String(totalPages).padStart(2, "0");
-
-        nextButton.textContent =
-            page === totalPages - 1
-                ? "All Stories Viewed"
-                : "View More Transformations ↓";
-
-        prevButton.textContent = "← Previous";
-
-    }
-
-    function navigateToPage(newPage) {
-
-        if (newPage < 0 || newPage >= totalPages) return;
-
-        page = newPage;
-
-        updateGallery();
-
-        // Bring gallery back into view after navigation
-        grid.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
+        cards.forEach(card => {
+            card.classList.add("is-visible");
         });
 
     }
-
-    nextButton.addEventListener("click", function () {
-        navigateToPage(page + 1);
-    });
-
-    prevButton.addEventListener("click", function () {
-        navigateToPage(page - 1);
-    });
-
-    // Initial display: cards 1 to 8
-    updateGallery();
 
 });
