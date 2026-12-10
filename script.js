@@ -1399,65 +1399,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-document.addEventListener("DOMContentLoaded", function () {
-
-    const form = document.getElementById("gymEnquiryForm");
-    const status = document.getElementById("formStatus");
-
-    if (!form) return;
-
-    form.addEventListener("submit", function (event) {
-
-        event.preventDefault();
-
-        if (!form.checkValidity()) {
-            form.reportValidity();
-            return;
-        }
-
-        const name = document.getElementById("gymName").value.trim();
-        const phone = document.getElementById("gymPhone").value.trim();
-        const email = document.getElementById("gymEmail").value.trim();
-        const message = document.getElementById("gymMessage").value.trim();
-
-        const recipient = "info@gymcoach.in"; // Replace with your actual email
-        const subject = encodeURIComponent("New GYMCOACH Website Enquiry");
-
-        const body = encodeURIComponent(
-            "New Enquiry from GYMCOACH Website\n\n" +
-            "Name: " + name + "\n" +
-            "Mobile Number: " + phone + "\n" +
-            "Email: " + email + "\n\n" +
-            "Message:\n" + message
-        );
-
-        const mailtoLink =
-            "mailto:" + recipient +
-            "?subject=" + subject +
-            "&body=" + body;
-
-        status.textContent = "Opening your email application...";
-
-        window.location.href = mailtoLink;
-
-    });
-
-});
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* ==========================================
-   GYMCOACH - WHATSAPP ENQUIRY FORM
+   GYMCOACH - WHATSAPP ONLY ENQUIRY FORM
 ========================================== */
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -1471,16 +1415,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
         event.preventDefault();
 
-        // Get form values
+        if (!enquiryForm.checkValidity()) {
+            enquiryForm.reportValidity();
+            return;
+        }
+
         const name = document.getElementById("gymName").value.trim();
         const phone = document.getElementById("gymPhone").value.trim();
         const email = document.getElementById("gymEmail").value.trim();
         const message = document.getElementById("gymMessage").value.trim();
 
-        // WhatsApp receiving number
         const whatsappNumber = "919360662094";
 
-        // Build WhatsApp enquiry
         const whatsappMessage =
 `🏋️ NEW GYMCOACH WEBSITE ENQUIRY
 
@@ -1496,22 +1442,16 @@ ${message}
 ━━━━━━━━━━━━━━━━
 Source: GYMCOACH Website`;
 
-        // Create WhatsApp URL
         const whatsappURL =
             `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
-        // Show status
         if (formStatus) {
             formStatus.textContent = "Opening WhatsApp...";
         }
 
-        // Open WhatsApp
-        const whatsappWindow = window.open(whatsappURL, "_blank");
-
-        if (!whatsappWindow) {
-            window.location.href = whatsappURL;
-        }
+        window.open(whatsappURL, "_blank");
 
     });
 
 });
+
