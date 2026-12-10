@@ -1432,14 +1432,47 @@ section[id] {
     order: 2;
     clear: both;
 }
+/* First coach photo - permanent zoom */
 
+.coach-slide:first-child img {
+    transform: scale(1.25);
+    transform-origin: center center;
+}
 
+/* Keep the remaining five photos normal */
 
-
-
-
-
-
+.coach-slide:not(:first-child) img {
+    transform: scale(1);
+}
+/* Second coach image - adjust image position downward */
+.coach-slide:nth-child(2) img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 65%;
+    transform: none;
+    
+}
+.coach-slide:nth-child(2) img {
+    transform: translateY(20px) scale(1);
+}
+.coach-slide:nth-child(2) img {
+    transform: scale(1);
+    object-fit: cover;
+    object-position: center top;
+}
+.coach-slide:nth-child(3) img {
+    transform: scale(1);
+    object-position: center 30%;
+}
+.coach-slide:nth-child(4) img {
+    transform: scale(1);
+    object-position: center 30%;
+}
+.coach-slide:nth-child(6) img {
+    transform: scale(1.2);
+    object-position: center center;
+}
 
 
 
