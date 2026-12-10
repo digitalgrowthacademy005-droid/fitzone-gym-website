@@ -1444,6 +1444,10 @@ section[id] {
 .coach-slide:not(:first-child) img {
     transform: scale(1);
 }
+.coach-slide:first-child img {
+    transform: scale(1.25) translateX(-45px);
+    transform-origin: center center;
+}
 /* Second coach image - adjust image position downward */
 .coach-slide:nth-child(2) img {
     width: 100%;
