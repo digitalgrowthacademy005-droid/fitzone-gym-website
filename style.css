@@ -1445,7 +1445,7 @@ section[id] {
     transform: scale(1);
 }
 .coach-slide:first-child img {
-    transform: scale(1.5) translateX(-45px);
+    transform: scale(1.4) translateX(-30px);
     transform-origin: center center;
 }
 /* Second coach image - adjust image position downward */
@@ -1475,7 +1475,7 @@ section[id] {
     object-position: center 30%;
 }
 .coach-slide:nth-child(6) img {
-    transform: scale(1.2);
+    transform: scale(1.4);
     object-position: center center;
 }
 
